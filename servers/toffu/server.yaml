@@ -1,0 +1,24 @@
+name: toffu
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: marketing
+  tags:
+    - marketing
+    - advertising
+    - google-ads
+    - meta-ads
+    - analytics
+    - remote
+about:
+  title: Toffu
+  description: AI marketing platform for Google, Meta, LinkedIn and TikTok ads. Read performance and account context, and stage campaign changes that run only after you confirm
+  icon: https://www.google.com/s2/favicons?domain=toffu.ai&sz=64
+remote:
+  transport_type: streamable-http
+  url: https://mcp.toffu.ai/mcp
+oauth:
+  - provider: toffu
+    secret: toffu.personal_access_token
+    env: TOFFU_PERSONAL_ACCESS_TOKEN
